@@ -154,16 +154,16 @@ footer p{max-width:none}
 <details><summary>What do I need to pay for besides the guide?</summary><p>A Claude plan that includes Claude Code. The voice, animation, audio and music tools in the guide are free and open source.</p></details>
 <details><summary>What computer do I need?</summary><p>Any modern Mac, Linux or Windows (with WSL) machine with 16 GB of RAM. No graphics card is needed; everything was built on 4 CPU cores.</p></details>
 <details><summary>Can I use the voices commercially?</summary><p>The guide shows you how to clone voices you have the rights to, such as your own recordings, and explains which sources to avoid. Always check the licence of any voice clip you use.</p></details>
-<details><summary>How do I get the guide after paying?</summary><p>Checkout is handled by Lemon Squeezy, which takes card payments and handles VAT. You get a download link straight away and by email.</p></details>
+<details><summary>How do I get the guide after paying?</summary><p>Checkout is handled securely by Stripe, which takes card payments and handles VAT. Your download link appears on screen as soon as you've paid.</p></details>
 <details><summary>Can I get a refund?</summary><p>If something's wrong with your download, reply to your receipt email and we'll sort it out.</p></details>
 </div></section>
 
 <section class="band buy" id="buy"><div class="wrap">
 <h2>Start your first series tonight</h2>
 <p>One payment. The full guide, the prompt pack and every future update to this edition.</p>
-<div class="card"><span>£12.99</span><p style="color:var(--mute)">16-page PDF · instant download · secure checkout by Lemon Squeezy</p>
+<div class="card"><span>£12.99</span><p style="color:var(--mute)">16-page PDF · instant download · secure checkout by Stripe</p>
 <a class="btn buylink" id="buybtn" href="#buy" style="width:100%">Buy now</a>
-<div id="note" role="status">Checkout isn't connected yet. The store owner needs to add their Lemon Squeezy checkout link.</div>
+<div id="note" role="status">Checkout isn't connected yet. Please try again later.</div>
 </div>
 </div></section>
 
@@ -171,8 +171,8 @@ footer p{max-width:none}
 
 <script>
 {
-// Paste your Lemon Squeezy checkout link here, e.g. https://YOURSTORE.lemonsqueezy.com/buy/xxxxxxxx
-const CHECKOUT_URL = "";
+// Stripe payment link
+const CHECKOUT_URL = "https://buy.stripe.com/8x2aEWcwqh0R7FabBQdQQ00";
 const links = document.querySelectorAll('.buylink');
 if (CHECKOUT_URL) {
   links.forEach(a => { a.href = CHECKOUT_URL; a.rel = 'noopener'; });
