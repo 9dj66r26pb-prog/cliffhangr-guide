@@ -1,32 +1,32 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>CliffHangr horror Shorts guide</title>
-<meta name="claude:search" content="A sales page for a £12.99 downloadable guide that teaches how to make animated horror YouTube Shorts using Claude, free text-to-speech voices, three.js animation and CC0 music. Dark night-time poster style with episode thumbnails, a chapter list, a step-by-step workflow, a sample script and a buy button. Similar to a digital product landing page or course sales page.">
+<title>SubPlot: make animated Shorts with Claude</title>
+<meta name="claude:search" content="A sales page for a £12.99 downloadable guide that teaches how to make animated story YouTube Shorts using Claude, free text-to-speech voices, three.js animation and CC0 music. Dark neon sunset style with episode thumbnails, a chapter list, a step-by-step workflow, a sample script and a buy button. Similar to a digital product landing page or course sales page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="The complete workflow behind the CliffHangr channel: write, voice, animate and post animated horror Shorts with Claude and free tools. 16-page PDF guide, £12.99.">
+<meta name="description" content="The complete workflow behind the SubPlot channel: write, voice, animate and post animated story Shorts with Claude and free tools. 16-page PDF guide, £12.99.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Creepster&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0d0a10;--bg2:#17111b;--ink:#efe8f1;--mute:#b3a8b8;--red:#e43a45;--blood:#8f0f1a;--moon:#f3e6b3}
+:root{color-scheme:dark;--bg:#0d0a10;--bg2:#17111b;--ink:#efe8f1;--mute:#b3a8b8;--red:#ff6a2b;--blood:#7b3dff;--moon:#ffc857}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--moon)}
-h1,h2{font-family:Creepster,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0 0 .4em;letter-spacing:.5px}
-h1{font-size:clamp(40px,6.5vw,72px);color:var(--red)}
+h1,h2{font-family:Poppins,Impact,sans-serif;font-weight:800;font-style:italic;line-height:1.05;margin:0 0 .4em;letter-spacing:.5px}
+h1{font-size:clamp(38px,6vw,66px);background:linear-gradient(90deg,#ff9a3c,#ff4f7b 45%,#8b5cff 75%,#3fa9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:clamp(32px,4.5vw,48px);color:var(--red)}
 h3{margin:0 0 .3em;font-size:18px}
 p{margin:0 0 1em;max-width:62ch}
 .band{padding:clamp(36px,6vw,88px) max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
 nav{position:sticky;top:0;z-index:5;background:rgba(13,10,16,.92);border-bottom:1px solid #2a2030;padding:10px max(5vw,16px);display:flex;align-items:center;gap:16px}
-nav b{font-family:Creepster,Impact,sans-serif;font-weight:400;font-size:26px;color:var(--red);margin-right:auto}
+nav b{font-family:Poppins,Impact,sans-serif;font-weight:800;font-style:italic;font-size:24px;color:#fff;margin-right:auto;display:flex;align-items:center;gap:10px}nav b img{width:38px;height:38px;border-radius:50%}
 nav a{color:var(--mute);text-decoration:none;font-size:15px}
 nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:8px;background:var(--red);color:#fff;font-weight:800;text-decoration:none;font-size:18px;border:0;cursor:pointer}
-.btn:hover{background:#ff4b57}.btn:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:8px;background:linear-gradient(90deg,#ff7a2b,#ff4f7b);color:#fff;font-weight:800;text-decoration:none;font-size:18px;border:0;cursor:pointer}
+.btn:hover{background:linear-gradient(90deg,#ff8f45,#ff6a91)}.btn:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
 nav .btn{min-height:44px;padding:8px 16px;font-size:15px;color:#fff}
-.hero{background:radial-gradient(circle at 78% 18%,#3a2a4a 0,#1a1222 35%,var(--bg) 70%);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero{background:radial-gradient(circle at 78% 18%,#4a2a5a 0,#1e1430 35%,var(--bg) 70%);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero .lead{font-size:clamp(18px,2vw,21px);color:var(--ink)}
 .price{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:8px}
 .price span{font-size:34px;font-weight:800}
@@ -43,7 +43,7 @@ nav .btn{min-height:44px;padding:8px 16px;font-size:15px;color:#fff}
 .facts span{color:var(--mute);font-size:15px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:28px}
 .steps div{background:var(--bg2);border:1px solid #2a2030;border-radius:10px;padding:20px}
-.steps i{font-style:normal;font-family:Creepster,Impact,sans-serif;font-size:34px;color:var(--red);display:block;line-height:1}
+.steps i{font-style:italic;font-weight:800;font-family:Poppins,Impact,sans-serif;font-size:30px;color:var(--red);display:block;line-height:1}
 .steps p{color:var(--mute);font-size:15px;margin:0}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .alt{background:var(--bg2)}
@@ -58,7 +58,7 @@ ul.ticks li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;h
 details{border-bottom:1px solid #2a2030;padding:14px 0}
 summary{cursor:pointer;font-weight:600;font-size:18px;min-height:32px}
 details p{color:var(--mute);margin:10px 0 0}
-.buy{text-align:center;background:linear-gradient(#0d0a10,#2a0a10)}
+.buy{text-align:center;background:linear-gradient(#0d0a10,#2a1240)}
 .buy p{margin-inline:auto}
 .buy .card{max-width:520px;margin:24px auto 0;background:var(--bg2);border:1px solid #3a2a40;border-radius:14px;padding:28px}
 .buy .card span{font-size:52px;font-weight:800;display:block}
@@ -69,15 +69,15 @@ footer p{max-width:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
-<nav><b>CliffHangr</b><a href="#how">How it works</a><a href="#inside">What's inside</a><a href="#faq">FAQ</a><a class="btn buylink" href="#buy">Get the guide</a></nav>
+<nav><b><img src="img/logo.png" alt="">SubPlot</b><a href="#how">How it works</a><a href="#inside">What's inside</a><a href="#faq">FAQ</a><a class="btn buylink" href="#buy">Get the guide</a></nav>
 
 <header class="band hero"><div class="wrap" style="display:contents">
 <div>
-<h1>Make animated horror Shorts with Claude</h1>
-<p class="lead">The exact workflow behind the CliffHangr channel. Claude writes the story, codes the cartoon scene and runs the pipeline. Free tools do the voices, animation and music. You post a finished 3-part series.</p>
+<h1>Make animated story Shorts with Claude</h1>
+<p class="lead">The exact workflow behind the SubPlot channel. Claude writes the story, codes the cartoon scene and runs the pipeline. Free tools do the voices, animation and music. You post a finished 3-part series. The worked example in the guide is a horror series, and the same steps work for any genre.</p>
 <div class="price"><a class="btn buylink" href="#buy">Buy the guide, £12.99</a><div><span>£12.99</span><small>16-page PDF, instant download</small></div></div>
 </div>
-<div class="fan" aria-label="Thumbnails from four CliffHangr series made with this workflow">
+<div class="fan" aria-label="Thumbnails from four series made with this workflow">
 <img src="img/t1.jpg" alt="Good Boy, episode 1 thumbnail"><img src="img/t2.jpg" alt="Hush, episode 1 thumbnail"><img src="img/t3.jpg" alt="Night Shift, episode 1 thumbnail"><img src="img/t4.jpg" alt="Advent, episode 1 thumbnail">
 </div>
 </div></header>
@@ -96,7 +96,7 @@ footer p{max-width:none}
 <div><i>Story</i><h3>Outline and scripts</h3><p>A 3-part outline built on a rule and a cold open, then line-by-line scripts with an emotion value on every line.</p></div>
 <div><i>Voice</i><h3>Free local voices</h3><p>Chatterbox text-to-speech with a speech-to-text check that retries any line that comes out wrong.</p></div>
 <div><i>Animate</i><h3>three.js cartoon scenes</h3><p>Toon-shaded 3D rendered frame by frame in a headless browser, timed to every spoken line.</p></div>
-<div><i>Mix</i><h3>Music and encode</h3><p>CC0 horror music ducked under the voices, then a clean MP4 small enough to upload anywhere.</p></div>
+<div><i>Mix</i><h3>Music and encode</h3><p>CC0 music ducked under the voices, then a clean MP4 small enough to upload anywhere.</p></div>
 <div><i>Post</i><h3>Thumbnails and captions</h3><p>The thumbnail formula, titles and captions for YouTube, Instagram and TikTok, and a 12-hour posting rhythm.</p></div>
 </div>
 </div></section>
@@ -135,7 +135,7 @@ footer p{max-width:none}
 <section class="band"><div class="wrap split">
 <div><h2>Who it's for</h2>
 <ul class="ticks">
-<li>You want a faceless horror Shorts channel without drawing or animating by hand.</li>
+<li>You want a faceless animated Shorts channel without drawing or animating by hand.</li>
 <li>You have a Claude plan with Claude Code, or are happy to get one.</li>
 <li>You'd rather own your pipeline than rent an AI video app by the minute.</li>
 <li>You're fine running commands Claude writes for you. No coding experience needed.</li>
@@ -167,7 +167,7 @@ footer p{max-width:none}
 </div>
 </div></section>
 
-<footer><p>© 2026 CliffHangr (@cliffhangrshorts). This is an independent guide. It is not made, sponsored or endorsed by Anthropic. Claude is a trademark of Anthropic, PBC, and is named here only to describe the tool the guide teaches. Thumbnails shown are from CliffHangr series made with this workflow.</p></footer>
+<footer><p>© 2026 SubPlot. This is an independent guide. It is not made, sponsored or endorsed by Anthropic. Claude is a trademark of Anthropic, PBC, and is named here only to describe the tool the guide teaches. Thumbnails shown are from CliffHangr series made with this workflow.</p></footer>
 
 <script>
 {

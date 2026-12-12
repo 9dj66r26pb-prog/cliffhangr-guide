@@ -1,4 +1,4 @@
-# CliffHangr guide site
+# SubPlot guide site
 
 Sales page for the guide "Make Animated Horror Shorts with Claude". Served with GitHub Pages from `main`.
 
